@@ -1,0 +1,9 @@
+# customised theme for the GUI
+# colour palette
+[theme]
+primaryColor="#444444"             
+backgroundColor="#ffffff"          
+secondaryBackgroundColor="#f0f0f0" 
+textColor="#444444"                          
+# font
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,300;1,14..32,300&display=swap"
